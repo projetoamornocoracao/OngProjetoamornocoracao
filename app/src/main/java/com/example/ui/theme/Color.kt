@@ -1,0 +1,57 @@
+package com.example.ui.theme
+
+import androidx.compose.ui.graphics.Color
+
+// Novo Modelo — Modern Porcelain, Petrol-Navy & Coral-Heart Palette (PANC)
+
+// Primary: Deep Institutional Petrol-Navy (from PANC emblem hand, wheelchair & text)
+val PetrolPrimary = Color(0xFF0F3D52)
+val PetrolPrimaryDark = Color(0xFF8CD2EE)
+val PetrolContainer = Color(0xFFD6EEF8)
+val OnPetrolContainer = Color(0xFF072330)
+val PetrolContainerDark = Color(0xFF14465C)
+val OnPetrolContainerDark = Color(0xFFC7ECFC)
+
+// Secondary: Vibrant Heart Coral-Red (compassion, CTAs & PANC heart)
+val CoralSecondary = Color(0xFFD93829)
+val CoralSecondaryDark = Color(0xFFFF8F83)
+val CoralContainer = Color(0xFFFFE3E0)
+val OnCoralContainer = Color(0xFF5C0D07)
+val CoralContainerDark = Color(0xFF6E1A12)
+val OnCoralContainerDark = Color(0xFFFFD8D3)
+
+// Tertiary: Fresh Emerald Care (verified, approved & free)
+val EmeraldTertiary = Color(0xFF187A57)
+val EmeraldTertiaryDark = Color(0xFF81DFB7)
+val EmeraldContainer = Color(0xFFD4F4E5)
+val OnEmeraldContainer = Color(0xFF073623)
+val EmeraldContainerDark = Color(0xFF134D37)
+val OnEmeraldContainerDark = Color(0xFFB3F0D4)
+
+// Warm Amber (in-analysis / prosthetics accents)
+val TerracottaContainer = Color(0xFFFFEBD6)
+val OnTerracottaContainer = Color(0xFF522802)
+val TerracottaContainerDark = Color(0xFF5E3107)
+val OnTerracottaContainerDark = Color(0xFFFFDEC0)
+
+// Crisp Porcelain Surface Hierarchy (Light)
+val PorcelainBackground = Color(0xFFF5F8FA)
+val CrispWhiteCard = Color(0xFFFFFFFF)
+val PorcelainSurfaceLow = Color(0xFFFCFDFE)
+val PorcelainSurface = Color(0xFFEEF3F7)
+val PorcelainSurfaceHigh = Color(0xFFE4ECF2)
+val PorcelainSurfaceHighest = Color(0xFFDAE4EC)
+val SlateOutline = Color(0xFFBCC9D4)
+val SlateOutlineVariant = Color(0xFFDDE5EC)
+val InkText = Color(0xFF102029)
+val MutedSlateText = Color(0xFF536672)
+
+// Deep Midnight Petrol Surface Hierarchy (Dark)
+val DarkPetrolBackground = Color(0xFF0D151A)
+val DarkPetrolSurfaceLow = Color(0xFF131E24)
+val DarkPetrolSurface = Color(0xFF18252D)
+val DarkPetrolSurfaceHigh = Color(0xFF21313B)
+val DarkPetrolSurfaceHighest = Color(0xFF2A3D49)
+val DarkSlateOutline = Color(0xFF455A67)
+val IceOnDark = Color(0xFFEAF2F6)
+val MutedIceOnDark = Color(0xFFB5C7D1)
